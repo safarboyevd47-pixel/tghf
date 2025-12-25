@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+/* .contanier {
+    width: 1240px;
+    padding: 0;
+    margin: 0 auto;
+}
+
+header {
+    background: #1e293b;
+    padding: 10px 0;
+}
+
+ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+ li {
+    position: relative;
+    color: white;
+    padding: 10px 15px;
+
+}
+li>ul{
+    display: none;
+}
+li:hover ul{
+    display: block;
+    position: absolute;
+    background: gray;
+    border-radius: 20px;
+    width: 200px;
+    text-align: center;
+} */
+header{
+    max-width: 100%;
+    height: 100px;
+    background: rgb(1, 1, 23);
+    color: white;
+}
+select{
+    background: rgba(0, 0, 0, 0.263);
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+}
+ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: end;
+    color: white;
+}
+a{
+    color: white;
+}
+button{
+    background: rgb(133, 16, 244);
+    border-radius: 20px;
+    width: 150px;
+    height: 50px;
+    margin: 10px;
+    color: white;
+}
+.ichida{
+    max-width: 100%;
+    height: 700px;
+    background: rgb(22, 22, 120);
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+footer{
+    max-width: 100%;
+    height: 100px;
+    background: rgb(1, 1, 23);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+h1{
+    color: white;
+}
+.div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
